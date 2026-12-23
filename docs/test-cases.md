@@ -31,7 +31,7 @@ Validate the functionality, accuracy, and integration of Virtual Tab, a CRM and 
 | TC-009 | Webhook event filtering | Outbound events are rejected and incoming events are processed | Outbound events rejected; incoming event created one CRM record | PASS |
 | TC-010 | Architecture diagram rendering | System architecture diagram renders in GitHub | Corrected SVG rendered successfully | PASS |
 | TC-011 | Webhook response sequencing | Failed database writes do not produce misleading success responses | Failure-path testing remains outstanding | NOT EXECUTED |
-| TC-012 | Gmail Thread ID validation | Gmail reply module receives a valid Thread ID | Successful execution recorded alongside additional failures | PARTIALLY VERIFIED |
+| TC-012 | Gmail Thread ID validation | Gmail reply module receives a populated, valid Thread ID | Successful reply processing demonstrated through functional testing; Thread ID eligibility safeguard confirmed through configuration inspection | PASS |
 
 ## Historical Execution Results
 
@@ -40,7 +40,7 @@ Validate the functionality, accuracy, and integration of Virtual Tab, a CRM and 
 | November 25, 2026 | Webhook scheduling and integration | Errors identified |
 | December 1, 2026 | Webhook processing and CRM record creation | Successful execution |
 | December 1, 2026 | Instagram webhook event filtering | PASS |
-| December 1, 2026 | Gmail reply workflow | Mixed successful and failed executions |
+| December 1, 2026 | Gmail reply workflow | Successful reply processing, Thread ID validation failures, and intentionally filtered executions |
 | December 2, 2026 | Webhook integration | Successful execution |
 | December 11, 2026 | Webhook integration | Successful execution |
 | December 11, 2026 | Controlled Gmail reply verification | PASS |
