@@ -1,0 +1,17 @@
+digraph VirtualTab {
+    rankdir=TB;
+    node [shape=box, style=rounded];
+
+    Instagram -> ManyChat;
+    ManyChat -> Make [label="Webhook"];
+
+    Gmail -> Make [style=dashed, label="In development"];
+
+    Make -> Airtable;
+
+    Airtable -> Opportunities;
+    Airtable -> "Next Action";
+    Airtable -> "Needs Reply Review";
+
+    "Needs Reply Review" -> "Follow-Up Notifications";
+}
