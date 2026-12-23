@@ -20,7 +20,7 @@ Defect identifiers and severity classifications were assigned retrospectively fo
 | DEF-004 | Gmail integration precondition error | High | Recovery verified |
 | DEF-009 | Webhook response scheduling | Medium | Successful subsequent executions |
 | DEF-010 | Webhook 404 error | High | Recovery verified |
-| DEF-011 | Missing Gmail Thread ID | High | Partial verification |
+| DEF-011 | Missing Gmail Thread ID | High | Resolved through functional testing |
 | DEF-012 | Airtable OAuth connection failure | High | Recovery verified |
 
 ---
@@ -197,7 +197,7 @@ The original cause of the 404 failures was not conclusively established.
 - Date identified: December 1, 2026
 - Components: Gmail, Make, Airtable
 - Severity: High
-- Status: Partial verification
+- Status: Resolved through functional testing
 
 **Expected Result:**
 
