@@ -1,98 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367pt" height="425pt" viewBox="0.00 0.00 367.00 425.00">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 420.8)">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="402pt" height="441pt" viewBox="0.00 0.00 402.00 441.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 436.6)">
 <title>VirtualTab</title>
-<polygon fill="white" stroke="none" points="-4,4 -4,-420.8 362.52,-420.8 362.52,4 -4,4"/>
+<polygon fill="white" stroke="none" points="-4,4 -4,-436.6 397.85,-436.6 397.85,4 -4,4"/>
 <!-- Instagram -->
 <g id="node1" class="node">
 <title>Instagram</title>
-<path fill="none" stroke="black" d="M136.49,-416.8C136.49,-416.8 88.51,-416.8 88.51,-416.8 82.51,-416.8 76.51,-410.8 76.51,-404.8 76.51,-404.8 76.51,-392.8 76.51,-392.8 76.51,-386.8 82.51,-380.8 88.51,-380.8 88.51,-380.8 136.49,-380.8 136.49,-380.8 142.49,-380.8 148.49,-386.8 148.49,-392.8 148.49,-392.8 148.49,-404.8 148.49,-404.8 148.49,-410.8 142.49,-416.8 136.49,-416.8"/>
-<text xml:space="preserve" text-anchor="middle" x="112.5" y="-394.6" font-family="Times,serif" font-size="14.00">Instagram</text>
+<path fill="none" stroke="black" d="M136.49,-432.6C136.49,-432.6 88.51,-432.6 88.51,-432.6 82.51,-432.6 76.51,-426.6 76.51,-420.6 76.51,-420.6 76.51,-408.6 76.51,-408.6 76.51,-402.6 82.51,-396.6 88.51,-396.6 88.51,-396.6 136.49,-396.6 136.49,-396.6 142.49,-396.6 148.49,-402.6 148.49,-408.6 148.49,-408.6 148.49,-420.6 148.49,-420.6 148.49,-426.6 142.49,-432.6 136.49,-432.6"/>
+<text xml:space="preserve" text-anchor="middle" x="112.5" y="-410.4" font-family="Times,serif" font-size="14.00">Instagram</text>
 </g>
 <!-- ManyChat -->
 <g id="node2" class="node">
 <title>ManyChat</title>
-<path fill="none" stroke="black" d="M138.05,-343.8C138.05,-343.8 86.94,-343.8 86.94,-343.8 80.94,-343.8 74.94,-337.8 74.94,-331.8 74.94,-331.8 74.94,-319.8 74.94,-319.8 74.94,-313.8 80.94,-307.8 86.94,-307.8 86.94,-307.8 138.05,-307.8 138.05,-307.8 144.05,-307.8 150.05,-313.8 150.05,-319.8 150.05,-319.8 150.05,-331.8 150.05,-331.8 150.05,-337.8 144.05,-343.8 138.05,-343.8"/>
-<text xml:space="preserve" text-anchor="middle" x="112.5" y="-321.6" font-family="Times,serif" font-size="14.00">ManyChat</text>
+<path fill="none" stroke="black" d="M138.05,-359.6C138.05,-359.6 86.94,-359.6 86.94,-359.6 80.94,-359.6 74.94,-353.6 74.94,-347.6 74.94,-347.6 74.94,-335.6 74.94,-335.6 74.94,-329.6 80.94,-323.6 86.94,-323.6 86.94,-323.6 138.05,-323.6 138.05,-323.6 144.05,-323.6 150.05,-329.6 150.05,-335.6 150.05,-335.6 150.05,-347.6 150.05,-347.6 150.05,-353.6 144.05,-359.6 138.05,-359.6"/>
+<text xml:space="preserve" text-anchor="middle" x="112.5" y="-337.4" font-family="Times,serif" font-size="14.00">ManyChat</text>
 </g>
 <!-- Instagram&#45;&gt;ManyChat -->
 <g id="edge1" class="edge">
 <title>Instagram-&gt;ManyChat</title>
-<path fill="none" stroke="black" d="M112.5,-380.61C112.5,-373.03 112.5,-363.9 112.5,-355.34"/>
-<polygon fill="black" stroke="black" points="116,-355.34 112.5,-345.34 109,-355.34 116,-355.34"/>
+<path fill="none" stroke="black" d="M112.5,-396.41C112.5,-388.83 112.5,-379.7 112.5,-371.14"/>
+<polygon fill="black" stroke="black" points="116,-371.14 112.5,-361.14 109,-371.14 116,-371.14"/>
 </g>
 <!-- Make -->
 <g id="node3" class="node">
 <title>Make</title>
-<path fill="none" stroke="black" d="M168.5,-255C168.5,-255 138.5,-255 138.5,-255 132.5,-255 126.5,-249 126.5,-243 126.5,-243 126.5,-231 126.5,-231 126.5,-225 132.5,-219 138.5,-219 138.5,-219 168.5,-219 168.5,-219 174.5,-219 180.5,-225 180.5,-231 180.5,-231 180.5,-243 180.5,-243 180.5,-249 174.5,-255 168.5,-255"/>
-<text xml:space="preserve" text-anchor="middle" x="153.5" y="-232.8" font-family="Times,serif" font-size="14.00">Make</text>
+<path fill="none" stroke="black" d="M168.5,-270.8C168.5,-270.8 138.5,-270.8 138.5,-270.8 132.5,-270.8 126.5,-264.8 126.5,-258.8 126.5,-258.8 126.5,-246.8 126.5,-246.8 126.5,-240.8 132.5,-234.8 138.5,-234.8 138.5,-234.8 168.5,-234.8 168.5,-234.8 174.5,-234.8 180.5,-240.8 180.5,-246.8 180.5,-246.8 180.5,-258.8 180.5,-258.8 180.5,-264.8 174.5,-270.8 168.5,-270.8"/>
+<text xml:space="preserve" text-anchor="middle" x="153.5" y="-248.6" font-family="Times,serif" font-size="14.00">Make</text>
 </g>
 <!-- ManyChat&#45;&gt;Make -->
 <g id="edge2" class="edge">
 <title>ManyChat-&gt;Make</title>
-<path fill="none" stroke="black" d="M111.95,-307.69C112.26,-297.2 113.85,-283.77 119.07,-273 120.58,-269.88 122.48,-266.87 124.61,-264.01"/>
-<polygon fill="black" stroke="black" points="127.13,-266.45 131,-256.59 121.82,-261.88 127.13,-266.45"/>
-<text xml:space="preserve" text-anchor="middle" x="146.28" y="-277.2" font-family="Times,serif" font-size="14.00">Webhook</text>
+<path fill="none" stroke="black" d="M111.95,-323.49C112.26,-313 113.85,-299.57 119.07,-288.8 120.58,-285.68 122.48,-282.67 124.61,-279.81"/>
+<polygon fill="black" stroke="black" points="127.13,-282.25 131,-272.39 121.82,-277.68 127.13,-282.25"/>
+<text xml:space="preserve" text-anchor="middle" x="146.28" y="-293" font-family="Times,serif" font-size="14.00">Webhook</text>
 </g>
 <!-- Airtable -->
 <g id="node5" class="node">
 <title>Airtable</title>
-<path fill="none" stroke="black" d="M172.43,-182C172.43,-182 134.56,-182 134.56,-182 128.56,-182 122.56,-176 122.56,-170 122.56,-170 122.56,-158 122.56,-158 122.56,-152 128.56,-146 134.56,-146 134.56,-146 172.43,-146 172.43,-146 178.43,-146 184.43,-152 184.43,-158 184.43,-158 184.43,-170 184.43,-170 184.43,-176 178.43,-182 172.43,-182"/>
-<text xml:space="preserve" text-anchor="middle" x="153.5" y="-159.8" font-family="Times,serif" font-size="14.00">Airtable</text>
+<path fill="none" stroke="black" d="M172.43,-197.8C172.43,-197.8 134.56,-197.8 134.56,-197.8 128.56,-197.8 122.56,-191.8 122.56,-185.8 122.56,-185.8 122.56,-173.8 122.56,-173.8 122.56,-167.8 128.56,-161.8 134.56,-161.8 134.56,-161.8 172.43,-161.8 172.43,-161.8 178.43,-161.8 184.43,-167.8 184.43,-173.8 184.43,-173.8 184.43,-185.8 184.43,-185.8 184.43,-191.8 178.43,-197.8 172.43,-197.8"/>
+<text xml:space="preserve" text-anchor="middle" x="153.5" y="-175.6" font-family="Times,serif" font-size="14.00">Airtable</text>
 </g>
 <!-- Make&#45;&gt;Airtable -->
 <g id="edge4" class="edge">
 <title>Make-&gt;Airtable</title>
-<path fill="none" stroke="black" d="M153.5,-218.81C153.5,-211.23 153.5,-202.1 153.5,-193.54"/>
-<polygon fill="black" stroke="black" points="157,-193.54 153.5,-183.54 150,-193.54 157,-193.54"/>
+<path fill="none" stroke="black" d="M153.5,-234.61C153.5,-227.03 153.5,-217.9 153.5,-209.34"/>
+<polygon fill="black" stroke="black" points="157,-209.34 153.5,-199.34 150,-209.34 157,-209.34"/>
 </g>
 <!-- Gmail -->
 <g id="node4" class="node">
 <title>Gmail</title>
-<path fill="none" stroke="black" d="M210.5,-343.8C210.5,-343.8 180.5,-343.8 180.5,-343.8 174.5,-343.8 168.5,-337.8 168.5,-331.8 168.5,-331.8 168.5,-319.8 168.5,-319.8 168.5,-313.8 174.5,-307.8 180.5,-307.8 180.5,-307.8 210.5,-307.8 210.5,-307.8 216.5,-307.8 222.5,-313.8 222.5,-319.8 222.5,-319.8 222.5,-331.8 222.5,-331.8 222.5,-337.8 216.5,-343.8 210.5,-343.8"/>
-<text xml:space="preserve" text-anchor="middle" x="195.5" y="-321.6" font-family="Times,serif" font-size="14.00">Gmail</text>
+<path fill="none" stroke="black" d="M210.5,-359.6C210.5,-359.6 180.5,-359.6 180.5,-359.6 174.5,-359.6 168.5,-353.6 168.5,-347.6 168.5,-347.6 168.5,-335.6 168.5,-335.6 168.5,-329.6 174.5,-323.6 180.5,-323.6 180.5,-323.6 210.5,-323.6 210.5,-323.6 216.5,-323.6 222.5,-329.6 222.5,-335.6 222.5,-335.6 222.5,-347.6 222.5,-347.6 222.5,-353.6 216.5,-359.6 210.5,-359.6"/>
+<text xml:space="preserve" text-anchor="middle" x="195.5" y="-337.4" font-family="Times,serif" font-size="14.00">Gmail</text>
 </g>
 <!-- Gmail&#45;&gt;Make -->
 <g id="edge3" class="edge">
 <title>Gmail-&gt;Make</title>
-<path fill="none" stroke="black" stroke-dasharray="5,2" d="M188.66,-307.3C184.55,-297.15 179.05,-284.2 173.5,-273 172.22,-270.42 170.83,-267.77 169.41,-265.13"/>
-<polygon fill="black" stroke="black" points="172.55,-263.57 164.61,-256.55 166.44,-266.99 172.55,-263.57"/>
-<text xml:space="preserve" text-anchor="middle" x="224.42" y="-277.2" font-family="Times,serif" font-size="14.00">In development</text>
+<path fill="none" stroke="black" d="M188.66,-323.1C184.55,-312.95 179.05,-300 173.5,-288.8 172.22,-286.22 170.83,-283.57 169.41,-280.93"/>
+<polygon fill="black" stroke="black" points="172.55,-279.37 164.61,-272.35 166.44,-282.79 172.55,-279.37"/>
+<text xml:space="preserve" text-anchor="middle" x="229.86" y="-293" font-family="Times,serif" font-size="14.00">Email Integration</text>
 </g>
 <!-- Opportunities -->
 <g id="node6" class="node">
 <title>Opportunities</title>
-<path fill="none" stroke="black" d="M80.99,-109C80.99,-109 12,-109 12,-109 6,-109 0,-103 0,-97 0,-97 0,-85 0,-85 0,-79 6,-73 12,-73 12,-73 80.99,-73 80.99,-73 86.99,-73 92.99,-79 92.99,-85 92.99,-85 92.99,-97 92.99,-97 92.99,-103 86.99,-109 80.99,-109"/>
-<text xml:space="preserve" text-anchor="middle" x="46.5" y="-86.8" font-family="Times,serif" font-size="14.00">Opportunities</text>
+<path fill="none" stroke="black" d="M80.99,-124.8C80.99,-124.8 12,-124.8 12,-124.8 6,-124.8 0,-118.8 0,-112.8 0,-112.8 0,-100.8 0,-100.8 0,-94.8 6,-88.8 12,-88.8 12,-88.8 80.99,-88.8 80.99,-88.8 86.99,-88.8 92.99,-94.8 92.99,-100.8 92.99,-100.8 92.99,-112.8 92.99,-112.8 92.99,-118.8 86.99,-124.8 80.99,-124.8"/>
+<text xml:space="preserve" text-anchor="middle" x="46.5" y="-102.6" font-family="Times,serif" font-size="14.00">Opportunities</text>
 </g>
 <!-- Airtable&#45;&gt;Opportunities -->
 <g id="edge5" class="edge">
 <title>Airtable-&gt;Opportunities</title>
-<path fill="none" stroke="black" d="M127.32,-145.63C113.72,-136.61 96.9,-125.44 82.13,-115.64"/>
-<polygon fill="black" stroke="black" points="84.3,-112.88 74.03,-110.27 80.43,-118.72 84.3,-112.88"/>
+<path fill="none" stroke="black" d="M127.32,-161.43C113.72,-152.41 96.9,-141.24 82.13,-131.44"/>
+<polygon fill="black" stroke="black" points="84.3,-128.68 74.03,-126.07 80.43,-134.52 84.3,-128.68"/>
 </g>
 <!-- Next Action -->
 <g id="node7" class="node">
 <title>Next Action</title>
-<path fill="none" stroke="black" d="M183.91,-109C183.91,-109 123.09,-109 123.09,-109 117.09,-109 111.09,-103 111.09,-97 111.09,-97 111.09,-85 111.09,-85 111.09,-79 117.09,-73 123.09,-73 123.09,-73 183.91,-73 183.91,-73 189.91,-73 195.91,-79 195.91,-85 195.91,-85 195.91,-97 195.91,-97 195.91,-103 189.91,-109 183.91,-109"/>
-<text xml:space="preserve" text-anchor="middle" x="153.5" y="-86.8" font-family="Times,serif" font-size="14.00">Next Action</text>
+<path fill="none" stroke="black" d="M183.91,-124.8C183.91,-124.8 123.09,-124.8 123.09,-124.8 117.09,-124.8 111.09,-118.8 111.09,-112.8 111.09,-112.8 111.09,-100.8 111.09,-100.8 111.09,-94.8 117.09,-88.8 123.09,-88.8 123.09,-88.8 183.91,-88.8 183.91,-88.8 189.91,-88.8 195.91,-94.8 195.91,-100.8 195.91,-100.8 195.91,-112.8 195.91,-112.8 195.91,-118.8 189.91,-124.8 183.91,-124.8"/>
+<text xml:space="preserve" text-anchor="middle" x="153.5" y="-102.6" font-family="Times,serif" font-size="14.00">Next Action</text>
 </g>
 <!-- Airtable&#45;&gt;Next Action -->
 <g id="edge6" class="edge">
 <title>Airtable-&gt;Next Action</title>
-<path fill="none" stroke="black" d="M153.5,-145.81C153.5,-138.23 153.5,-129.1 153.5,-120.54"/>
-<polygon fill="black" stroke="black" points="157,-120.54 153.5,-110.54 150,-120.54 157,-120.54"/>
+<path fill="none" stroke="black" d="M153.5,-161.61C153.5,-154.03 153.5,-144.9 153.5,-136.34"/>
+<polygon fill="black" stroke="black" points="157,-136.34 153.5,-126.34 150,-136.34 157,-136.34"/>
 </g>
 <!-- Needs Reply Review -->
 <g id="node8" class="node">
 <title>Needs Reply Review</title>
-<path fill="none" stroke="black" d="M336.59,-109C336.59,-109 226.4,-109 226.4,-109 220.4,-109 214.4,-103 214.4,-97 214.4,-97 214.4,-85 214.4,-85 214.4,-79 220.4,-73 226.4,-73 226.4,-73 336.59,-73 336.59,-73 342.59,-73 348.59,-79 348.59,-85 348.59,-85 348.59,-97 348.59,-97 348.59,-103 342.59,-109 336.59,-109"/>
-<text xml:space="preserve" text-anchor="middle" x="281.5" y="-86.8" font-family="Times,serif" font-size="14.00">Needs Reply Review</text>
+<path fill="none" stroke="black" d="M336.59,-124.8C336.59,-124.8 226.4,-124.8 226.4,-124.8 220.4,-124.8 214.4,-118.8 214.4,-112.8 214.4,-112.8 214.4,-100.8 214.4,-100.8 214.4,-94.8 220.4,-88.8 226.4,-88.8 226.4,-88.8 336.59,-88.8 336.59,-88.8 342.59,-88.8 348.59,-94.8 348.59,-100.8 348.59,-100.8 348.59,-112.8 348.59,-112.8 348.59,-118.8 342.59,-124.8 336.59,-124.8"/>
+<text xml:space="preserve" text-anchor="middle" x="281.5" y="-102.6" font-family="Times,serif" font-size="14.00">Needs Reply Review</text>
 </g>
 <!-- Airtable&#45;&gt;Needs Reply Review -->
 <g id="edge7" class="edge">
 <title>Airtable-&gt;Needs Reply Review</title>
-<path fill="none" stroke="black" d="M184.81,-145.63C201.47,-136.39 222.16,-124.91 240.13,-114.95"/>
-<polygon fill="black" stroke="black" points="241.69,-118.08 248.74,-110.17 238.3,-111.96 241.69,-118.08"/>
+<path fill="none" stroke="black" d="M184.81,-161.43C201.47,-152.19 222.16,-140.71 240.13,-130.75"/>
+<polygon fill="black" stroke="black" points="241.69,-133.88 248.74,-125.97 238.3,-127.76 241.69,-133.88"/>
 </g>
 <!-- Follow&#45;Up Notifications -->
 <g id="node9" class="node">
@@ -103,8 +103,9 @@
 <!-- Needs Reply Review&#45;&gt;Follow&#45;Up Notifications -->
 <g id="edge8" class="edge">
 <title>Needs Reply Review-&gt;Follow-Up Notifications</title>
-<path fill="none" stroke="black" d="M281.5,-72.81C281.5,-65.23 281.5,-56.1 281.5,-47.54"/>
-<polygon fill="black" stroke="black" points="285,-47.54 281.5,-37.54 278,-47.54 285,-47.54"/>
+<path fill="none" stroke="black" d="M281.5,-88.65C281.5,-76.96 281.5,-61.19 281.5,-47.62"/>
+<polygon fill="black" stroke="black" points="285,-47.92 281.5,-37.92 278,-47.92 285,-47.92"/>
+<text xml:space="preserve" text-anchor="middle" x="337.67" y="-58.2" font-family="Times,serif" font-size="14.00">Temporarily paused</text>
 </g>
 </g>
 </svg>
