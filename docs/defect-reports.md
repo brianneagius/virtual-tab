@@ -2,103 +2,89 @@
 
 ## Overview
 
-This document records defects identified, investigated,
-and addressed during the development and testing of
-Virtual Tab.
+This document records defects identified, investigated, and addressed during the development and testing of Virtual Tab, a CRM and workflow automation solution.
 
-Testing included functional testing, integration testing,
-negative testing, data validation, and automated
-regression testing.
+Testing included functional testing, systems integration testing, API troubleshooting, data validation, and regression verification.
 
-Defect identifiers and severity classifications were
-assigned retrospectively for portfolio documentation.
+Historical defect dates and execution results are preserved from Make notifications, execution history, and controlled testing.
+
+Defect identifiers and severity classifications were assigned retrospectively for portfolio documentation.
 
 ## Defect Summary
 
 | ID | Defect | Severity | Status |
 |---|---|---|---|
-| DEF-001 | Gmail reply routing | High | Resolved |
-| DEF-002 | Instagram webhook event filtering | High | Resolved |
+| DEF-001 | Gmail reply routing | High | Resolved through controlled testing |
+| DEF-002 | Instagram webhook event filtering | High | Resolved through controlled testing |
 | DEF-003 | Architecture diagram rendering | Low | Resolved |
-| DEF-004 | Gmail integration precondition error | High | Retest pending |
-| DEF-005 | Invalid deposit confirmation | High | Resolved in QA |
-| DEF-006 | Payment and access validation | High | Resolved in QA |
-| DEF-007 | Missing deadline handling | Medium | Resolved in QA |
-| DEF-008 | Financial display precision | Medium | Resolved |
+| DEF-004 | Gmail integration precondition error | High | Recovery verified |
+| DEF-009 | Webhook response scheduling | Medium | Successful subsequent executions |
+| DEF-010 | Webhook 404 error | High | Recovery verified |
+| DEF-011 | Missing Gmail Thread ID | High | Partial verification |
+| DEF-012 | Airtable OAuth connection failure | High | Recovery verified |
 
 ---
 
 ## DEF-001: Gmail Reply Routing
 
-- Date: December 11, 2026
-- Component: Gmail, Make, Airtable
+- Verification date: December 11, 2026
+- Components: Gmail, Make, Airtable
 - Severity: High
 - Status: Resolved through controlled testing
 
 **Expected Result:**
 
-Email replies initiated through Airtable should reach
-the intended recipient and original email thread.
+Email replies initiated through Airtable should reach the intended recipient and original email conversation.
 
 **Actual Result:**
 
-The reply routing configuration was restricted to
-a previous test email address.
+The recipient routing configuration was restricted to a previous test email address.
 
 **Corrective Action:**
 
-Updated the recipient routing configuration and
-validated email thread information.
+Updated recipient routing configuration and validated email conversation information.
 
 **Verification:**
 
-Confirmed successful delivery to the intended test
-inbox, updated the last email reply timestamp,
-and verified that the send-reply checkbox cleared.
+Confirmed delivery to the intended test inbox, updated the last email reply timestamp, and verified that the send-reply checkbox cleared.
 
 ---
 
 ## DEF-002: Instagram Webhook Event Filtering
 
 - Date: December 1, 2026
-- Component: Instagram, ManyChat, Make
+- Components: Instagram, ManyChat, Make
 - Severity: High
 - Status: Resolved through controlled testing
 
 **Expected Result:**
 
-Incoming customer messages should reach the CRM
-without incorrectly processing outbound events.
+Incoming customer messages should reach the CRM without incorrectly processing outbound events.
 
 **Actual Result:**
 
-Webhook event filtering required correction to
-distinguish incoming and outgoing messages.
+Webhook filtering required correction to distinguish incoming and outgoing messages.
 
 **Corrective Action:**
 
-Updated webhook filtering conditions using
-recipient and receiving-account identifiers.
+Updated webhook filtering conditions using recipient and receiving-account identifiers.
 
 **Verification:**
 
-Confirmed that outbound events were rejected
-and a controlled incoming event created
-one CRM record.
+Controlled testing confirmed that outbound events were rejected and an incoming event created one CRM record.
 
 ---
 
 ## DEF-003: Architecture Diagram Rendering
 
 - Date: December 23, 2026
-- Component: GitHub, Graphviz
+- Components: GitHub, Graphviz
 - Severity: Low
 - Status: Resolved
 
 **Expected Result:**
 
-The architecture diagram should render correctly
-within the GitHub documentation.
+The architecture diagram should render correctly within the project documentation.
 
 **Actual Result:**
 
@@ -106,181 +92,170 @@ GitHub returned an invalid image source error.
 
 **Corrective Action:**
 
-Replaced the invalid file with a valid SVG export
-and synchronized the Graphviz source documentation.
+Replaced the invalid file with a valid SVG export and synchronized the Graphviz source documentation.
 
 **Verification:**
 
-Confirmed successful rendering within
-architecture.md.
+Confirmed successful rendering within architecture.md.
 
 ---
 
 ## DEF-004: Gmail Integration Precondition Error
 
 - Date identified: December 17, 2026
-- Component: Gmail, Make
+- Components: Gmail, Make
 - Severity: High
-- Status: Original workflow requires final retest
+- Status: Functional recovery verified
 
 **Expected Result:**
 
-The Gmail monitoring workflow should retrieve
-qualifying incoming messages without errors.
+The Gmail monitoring workflow should retrieve qualifying incoming messages without errors.
 
 **Actual Result:**
 
-The Gmail module returned:
+Make reported the following error:
 
-400 - Precondition check failed
+`[400] Precondition check failed.`
 
 **Investigation:**
 
-Reviewed connection status, mailbox configuration,
-trigger conditions, and workflow execution history.
+Reviewed connection status, mailbox configuration, trigger conditions, and workflow execution history.
 
 **Verification:**
 
-Subsequent Gmail checks completed successfully.
+- December 19: Separate controlled email ingestion testing completed successfully.
+- December 23: The original Gmail intake scenario successfully completed Gmail message retrieval and Airtable record creation.
 
-A separate controlled received-email test on
-December 19 confirmed successful Gmail ingestion,
-Airtable record creation, sender and subject mapping,
-and test-label removal.
+**Root Cause:**
 
-The original cause of the December 17 error was
-not conclusively established. Final end-to-end
-retesting of the original workflow remains pending.
+The original precondition failure was not conclusively isolated.
 
 ---
 
-## DEF-005: Invalid Deposit Confirmation
+## DEF-009: Webhook Response Scheduling
 
-- Date: December 19, 2026
-- Component: Catering dashboard
-- Severity: High
-- Status: Resolved in offline QA environment
-
-**Expected Result:**
-
-Only valid deposit confirmation values should
-permit progression through the booking workflow.
-
-**Actual Result:**
-
-Invalid text values could bypass confirmation
-logic in the original dashboard.
-
-**Corrective Action:**
-
-Implemented stricter validation of confirmation
-values in the corrected QA copy.
-
-**Verification:**
-
-Automated negative testing confirmed that
-invalid text values were rejected.
-
-Regression test result: PASS
-
----
-
-## DEF-006: Payment and Access Validation
-
-- Date: December 19, 2026
-- Component: Client onboarding and handoff
-- Severity: High
-- Status: Resolved in offline QA environment
-
-**Expected Result:**
-
-Client handoff should require verified payment,
-agreement, access approval, and completed tasks.
-
-**Actual Result:**
-
-Invalid text-based status values could bypass
-some validation conditions.
-
-**Corrective Action:**
-
-Strengthened validation requirements for
-payment, agreement, access, and task completion
-in the corrected QA copy.
-
-**Verification:**
-
-Automated tests confirmed rejection of invalid
-payment, agreement, and access values,
-as well as incomplete handoff requirements.
-
-Regression test result: PASS
-
----
-
-## DEF-007: Missing Deadline Handling
-
-- Date: December 19, 2026
-- Component: Catering workflow and action queue
+- Date identified: November 25, 2026
+- Components: Make, Webhooks
 - Severity: Medium
-- Status: Resolved in offline QA environment
+- Status: Successful subsequent executions
 
 **Expected Result:**
 
-Records with missing deposit or follow-up
-deadlines should be flagged for staff review.
+Incoming webhook requests should be processed immediately and receive an appropriate response.
 
 **Actual Result:**
 
-Some missing deadlines were not identified
-in the original dashboard.
+Make reported:
 
-**Corrective Action:**
+`Response can't be processed when scenario is not executed immediately on data arrival.`
 
-Updated business logic to flag incomplete
-deadline information.
+**Investigation:**
+
+Identified an incompatibility between scenario scheduling and webhook response processing.
 
 **Verification:**
 
-Automated regression tests confirmed that
-missing deposit and follow-up deadlines
-were identified for immediate review.
+December 1 execution history confirmed instant execution, successful webhook processing, webhook response completion, and Airtable record creation.
 
-Regression test result: PASS
+The exact configuration change was not independently established from the available evidence.
 
 ---
 
-## DEF-008: Financial Display Precision
+## DEF-010: Webhook 404 Error
 
-- Date: December 19, 2026
-- Component: Airtable reporting
-- Severity: Medium
-- Status: Resolved
+- Date identified: November 25, 2026
+- Components: Make, Webhooks
+- Severity: High
+- Status: Functional recovery verified
 
 **Expected Result:**
 
-Booking values and outstanding balances should
-display currency with two decimal places.
+Webhook integration should successfully process incoming requests.
 
 **Actual Result:**
 
-Calculated financial fields displayed rounded
-whole-dollar values.
+Three separate error notifications reported:
 
-**Corrective Action:**
+`[404] NOT_FOUND`
 
-Updated currency field formatting to display
-two decimal places.
+**Investigation:**
+
+Reviewed historical error notifications and subsequent workflow execution history.
 
 **Verification:**
 
-Validated 18 fictional test records in an
-isolated Airtable copy.
+The same Integration Webhooks scenario recorded successful executions on December 1, December 2, and December 11.
 
-All 18 records matched expected statuses
-and financial amounts.
+December 1 execution details confirmed successful webhook processing, response completion, and Airtable record creation.
 
-Regression test result: PASS
+The original cause of the 404 failures was not conclusively established.
+
+---
+
+## DEF-011: Missing Gmail Thread ID
+
+- Date identified: December 1, 2026
+- Components: Gmail, Make, Airtable
+- Severity: High
+- Status: Partial verification
+
+**Expected Result:**
+
+The Gmail reply module should receive a valid Thread ID and reply to the intended email conversation.
+
+**Actual Result:**
+
+Make reported:
+
+`Validation failed for 1 parameter(s).`
+
+`Missing value of required parameter 'threadId'.`
+
+**Investigation:**
+
+Identified a missing mandatory parameter in the Gmail reply operation.
+
+**Historical Execution Results:**
+
+| December 1 Execution | Result |
+|---|---|
+| 1:35 AM | Failed |
+| 1:37 AM | Passed |
+| 1:38 AM | Failed |
+| 1:39 AM | Failed |
+
+**Verification:**
+
+The successful execution completed Airtable record search, Gmail reply, and Airtable record update.
+
+Additional failures occurred afterward. Subsequent controlled reply verification on December 11 demonstrated reply functionality, but permanent resolution of the original demo scenario was not independently confirmed.
+
+---
+
+## DEF-012: Airtable OAuth Connection Failure
+
+- Date identified: December 19, 2026
+- Components: Make, Airtable
+- Severity: High
+- Status: Functional recovery verified
+
+**Expected Result:**
+
+Make should verify the Airtable connection and initialize the integration workflow.
+
+**Actual Result:**
+
+The workflow failed to initialize because Airtable OAuth connection verification reported that the service was temporarily unavailable.
+
+**Corrective Activity:**
+
+Consolidated Make and Airtable account access under a dedicated business email account.
+
+**Verification:**
+
+On December 23, the original Gmail intake scenario successfully completed message retrieval and Airtable record creation.
+
+The specific cause of the temporary service failure was not conclusively established.
 
 ---
 
@@ -288,63 +263,36 @@ Regression test result: PASS
 
 ### Webhook Response Sequencing
 
-A webhook workflow was observed returning
-a response before completing Airtable record
-creation.
-
-Further testing is required to confirm that
-a successful response cannot conceal a
-failed database write.
-
-Status: Investigation and verification pending.
+Further testing is required to determine whether a successful webhook response could conceal a failed database write.
 
 ### Follow-Up Notifications
 
-Follow-up notifications were implemented and
-tested, then intentionally paused to conserve
-automation credits.
+Follow-up notifications were implemented and tested, then intentionally paused to conserve automation credits.
 
-This is an operational decision, not an
-unresolved software defect.
+This is an operational decision, not an unresolved software defect.
 
----
+## Testing Scope
 
-## Regression Testing Results
+Testing was conducted using controlled test accounts and demonstration records.
 
-| Test Activity | Result |
-|---|---|
-| Original offline baseline tests | 24 passed |
-| Corrected offline regression suite | 44 passed |
-| Airtable data and financial validation | 18 of 18 matched |
-| Controlled received-email integration | Passed |
-| Duplicate event replay | Passed |
-| Invalid input validation | Passed in QA |
-| Booking and cancellation logic | Passed in QA |
+Successful controlled testing does not establish production reliability.
 
-The baseline and corrected regression suites
-contain overlapping test coverage.
-
-Testing was performed using controlled test
-accounts, fictional records, and isolated
-QA environments where applicable.
-
-Offline testing does not establish production
-deployment or production reliability.
+Catering Dashboard-specific defects and automated business logic testing are documented separately from Virtual Tab.
 
 ## Technical Skills Demonstrated
 
 - Defect identification and documentation
 - Functional testing
 - Systems integration testing
-- Negative testing
-- Regression testing
-- JavaScript automated testing
 - API and webhook troubleshooting
-- Business logic validation
+- Required parameter validation
+- OAuth connection troubleshooting
+- Regression verification
 - CRM data validation
-- Financial data accuracy testing
-- Software configuration management
+- Historical execution analysis
 - Technical documentation
+
+## Related Documentation
 
 ## Related Documentation
 
