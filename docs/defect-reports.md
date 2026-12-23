@@ -230,6 +230,32 @@ The successful execution completed Airtable record search, Gmail reply, and Airt
 
 Additional failures occurred afterward. Subsequent controlled reply verification on December 11 demonstrated reply functionality, but permanent resolution of the original demo scenario was not independently confirmed.
 
+
+**Additional Investigation — December 23, 2026:**
+
+Configuration inspection confirmed that the Airtable search requires:
+
+- Email as the inquiry source
+- Explicit reply approval
+- Non-empty reply content
+- A populated Gmail Thread ID
+- A designated demo email address
+
+A downstream filter also requires an existing Airtable record ID before allowing Gmail reply execution.
+
+Historical executions at 1:39:59 AM and 1:40:05 AM completed the Airtable search but did not pass the filter.
+
+These filtered executions are consistent with protective workflow behavior and should not be classified as additional Gmail failures solely because no reply was sent.
+
+**Revised Assessment:**
+
+The original missing Thread ID remains a documented integration defect. Subsequent filtered executions demonstrate conditional processing, but the specific unmet conditions were not independently established.
+
+Full resolution remains partially verified.
+
+See [Security Controls and Workflow Safeguards](security-controls.md) for additional details.
+
+
 ---
 
 ## DEF-012: Airtable OAuth Connection Failure
