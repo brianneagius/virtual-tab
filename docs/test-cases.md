@@ -62,7 +62,7 @@ Historical dates reflect recorded execution results or defect notifications. Ori
 | TC-003 | DEF-010 | Functional recovery verified |
 | TC-007 | DEF-001 | Resolved through controlled testing |
 | TC-010 | DEF-003 | Resolved |
-| TC-012 | DEF-011 | Partial verification |
+| TC-012 | DEF-011 | Resolved through functional testing |
 
 ## Test Evidence
 
