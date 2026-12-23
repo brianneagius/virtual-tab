@@ -49,6 +49,10 @@ and reduce missed follow-ups.
 - Defect identification and troubleshooting
 - Technical documentation
 - Version control
+- Regression testing and recovery verification
+- Negative testing and conditional workflow validation
+- Security-aware workflow design and risk mitigation
+- Defect traceability and evidence management
 
 ## Quality Assurance
 
@@ -74,9 +78,14 @@ and demonstration records.
 
 ## Technical Documentation
 
-- [System Architecture](docs/architecture.md)
-- [Graphviz Source Code](docs/architecture.dot)
-- [QA Test Cases and Execution Results](docs/test-cases.md)
+| Document | Description |
+|---|---|
+| [System Architecture](docs/architecture.md) | System components, integrations and data flow |
+| [Graphviz Source Code](docs/architecture.dot) | Architecture diagram source |
+| [QA Test Cases and Execution Results](docs/test-cases.md) | Functional testing, integration testing and verification results |
+| [Defect Reports and Resolutions](docs/defect-reports.md) | Historical defects, investigations and corrective actions |
+| [Security Controls and Workflow Safeguards](docs/security-controls.md) | Defensive validation and conditional workflow execution |
+| [QA Testing Evidence](evidence/README.md) | Sanitized execution screenshots and historical error notifications |
 
 ## Project Purpose
 
