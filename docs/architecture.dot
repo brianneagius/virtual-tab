@@ -5,7 +5,7 @@ digraph VirtualTab {
     Instagram -> ManyChat;
     ManyChat -> Make [label="Webhook"];
 
-    Gmail -> Make [style=dashed, label="In development"];
+    Gmail -> Make [label="Email Integration"];
 
     Make -> Airtable;
 
@@ -13,5 +13,6 @@ digraph VirtualTab {
     Airtable -> "Next Action";
     Airtable -> "Needs Reply Review";
 
-    "Needs Reply Review" -> "Follow-Up Notifications";
+    "Needs Reply Review" -> "Follow-Up Notifications"
+        [label="Temporarily paused"];
 }
