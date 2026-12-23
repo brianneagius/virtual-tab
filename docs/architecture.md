@@ -16,31 +16,44 @@ automation.
 
 | Component | Function |
 |---|---|
-| Instagram | Customer inquiries |
+| Instagram | Customer inquiry intake |
 | ManyChat | Messaging automation |
 | Make | Workflow automation and system integration |
 | Airtable | CRM and opportunity management |
-| Gmail | Email integration in development |
+| Gmail | Email intake and reply integration |
+| Webhooks | Event-driven data transmission |
 
-## Development Status
+## System Workflow
 
-- Instagram webhook integration: Implemented
-- CRM database structure: Developed
-- Opportunity tracking dashboard: Developed
-- Gmail integration: In development
-- Automated follow-up notifications: Implemented and functional; temporarily disabled to conserve automation credits.
-## Technical Competencies
+1. Customer inquiries originate from Instagram or Gmail.
+2. ManyChat processes Instagram messages.
+3. Make receives and processes inquiry data.
+4. Customer information is mapped to Airtable.
+5. Inquiries are categorized and assigned next actions.
+6. Opportunities requiring responses are identified.
+7. Follow-up automation generates notifications when enabled.
 
-- Systems architecture
-- API integration
-- Webhook configuration
-- Data flow mapping
-- Database design
-- Workflow automation
-- Technical documentation
+## Implementation Status
 
-## Security and Privacy
+| Feature | Status |
+|---|---|
+| Instagram integration | Implemented and tested |
+| Gmail integration | Implemented and tested |
+| Webhook routing | Implemented and tested |
+| CRM data mapping | Implemented and tested |
+| Inquiry classification | Implemented and tested |
+| Next Action automation | Implemented and tested |
+| Gmail reply integration | Implemented and tested |
+| Automated follow-up notifications | Implemented, tested, temporarily paused |
 
-Proprietary configurations, API credentials, and
-confidential customer information are excluded from
-this public documentation.
+## Operational Considerations
+
+Follow-up notifications were intentionally disabled
+to conserve automation credits.
+
+Integration functionality was verified using controlled
+test accounts and demonstration records.
+
+## Quality Assurance
+
+[View QA Test Cases and Execution Results](test-cases.md)
