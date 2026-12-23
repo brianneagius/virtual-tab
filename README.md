@@ -2,44 +2,85 @@
 # Virtual Tab
 
 ## Project Overview
-Virtual Tab is a CRM and workflow automation solution designed to help small businesses capture customer inquiries, organize sales opportunities, and reduce missed follow-ups.
+
+Virtual Tab is a CRM and workflow automation solution
+designed to help small businesses capture customer inquiries,
+centralize communication, organize sales opportunities,
+and reduce missed follow-ups.
+
+## Key Functionality
+
+- Instagram and Gmail inquiry capture
+- Centralized customer relationship management
+- Automated inquiry classification
+- API and webhook integration
+- Sales opportunity tracking
+- Next Action automation
+- Email replies through Airtable
+- Automated follow-up notifications
 
 ## Technical Architecture
 
-- **ManyChat:** Instagram messaging automation
-- **Make:** Workflow automation and system integration
-- **Airtable:** CRM database and opportunity management
-- **Gmail:** Email integration
-- **Webhooks and APIs:** Communication between platforms
+![Virtual Tab System Architecture](docs/architecture.svg)
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Airtable | CRM and database management |
+| Make | Workflow automation and system integration |
+| ManyChat | Instagram messaging automation |
+| Gmail | Email intake and reply integration |
+| APIs and Webhooks | Data transmission between platforms |
+| Graphviz | System architecture visualization |
+| JavaScript and Node.js | Automated testing in an isolated environment |
+| GitHub | Version control and technical documentation |
 
 ## Technical Skills Demonstrated
 
-- Systems analysis and design
-- API integration
-- Database design
+- Systems analysis
 - Workflow automation
-- Webhook configuration
-- Troubleshooting and debugging
-- Software testing and quality assurance
-- Business process improvement
+- API and webhook integration
+- Data mapping and validation
+- CRM solution development
+- Functional and integration testing
+- End-to-end testing
+- Automated software testing
+- Defect identification and troubleshooting
+- Technical documentation
+- Version control
 
-## Development Status
+## Quality Assurance
 
-- Instagram webhook integration — implemented
-- CRM database structure — developed
-- Opportunity tracking dashboard — developed
-- Gmail integration — in development
-- Automated follow-up notifications — planned
-- Performance monitoring — planned
+Gmail and Instagram integrations, webhook routing,
+CRM record creation, inquiry classification, and
+email reply functionality were successfully tested.
 
-## Project Goals
+Additional automated tests were completed in an
+isolated environment to validate input handling,
+duplicate prevention, workflow restrictions, and
+dashboard accuracy.
 
-Reduce missed customer inquiries, improve response times, centralize communication, and establish a scalable workflow for managing business opportunities.
+## Project Status
 
-## Developer
+Core integrations have been implemented and tested.
 
-Brianne Agius
+Automated follow-up notifications were successfully
+implemented and tested, then intentionally disabled
+to conserve automation credits.
 
-## Project Notice
+Testing was conducted using controlled test accounts
+and demonstration records.
 
-This repository serves as a public technical portfolio. Proprietary configurations, credentials and confidential customer information are excluded.
+## Technical Documentation
+
+- [System Architecture](docs/architecture.md)
+- [Graphviz Source Code](docs/architecture.dot)
+- [QA Test Cases and Execution Results](docs/test-cases.md)
+
+## Project Purpose
+
+Virtual Tab demonstrates the practical application
+of information systems, software quality assurance,
+business process automation, and system integration
+to real-world business challenges.
