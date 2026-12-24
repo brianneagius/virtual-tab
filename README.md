@@ -86,6 +86,7 @@ and demonstration records.
 | [Defect Reports and Resolutions](docs/defect-reports.md) | Historical defects, investigations and corrective actions |
 | [Security Controls and Workflow Safeguards](docs/security-controls.md) | Defensive validation and conditional workflow execution |
 | [QA Testing Evidence](evidence/README.md) | Sanitized execution screenshots and historical error notifications |
+| [Workflow Implementation and Configuration](implementation/README.md) | Sanitized JSON workflow configurations, data mappings and business logic |
 
 ## Project Purpose
 
