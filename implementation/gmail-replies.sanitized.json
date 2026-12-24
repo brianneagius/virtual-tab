@@ -1,0 +1,79 @@
+{
+  "title": "Gmail replies (demo)",
+  "artifact_type": "sanitized documentation-only excerpt of existing Make scenario",
+  "importable": false,
+  "export_review_date": "2026-12-24",
+  "notes": [
+    "Module IDs are local step numbers, not live scenario or connection identifiers.",
+    "Account connections, hook IDs, full export metadata and resource IDs are removed or replaced. Field aliases are consistent across these copies but do not identify live fields.",
+    "Redactions are intentional; this document is not a deployable Make blueprint or a security certification."
+  ],
+  "flow": [
+    {
+      "id": 1,
+      "module": "airtable:ActionSearchRecords",
+      "version": 3,
+      "parameters": {
+        "__IMTCONN__": "REDACTED_NOT_CONFIGURED"
+      },
+      "mapper": {
+        "base": "RESOURCE_ID_REDACTED",
+        "table": "RESOURCE_ID_REDACTED",
+        "formula": "AND({Source}=\"Email\", {Send email reply}, LEN(TRIM({Email reply draft}&\"\"))>0, LEN(TRIM({Gmail Thread ID}&\"\"))>0, {Email or phone}=\"DEMO_EMAIL_REDACTED\")",
+        "maxRecords": "10",
+        "useColumnId": false,
+        "formulaField": "formula"
+      }
+    },
+    {
+      "id": 2,
+      "module": "google-email:replyToAnEmail",
+      "version": 4,
+      "parameters": {
+        "__IMTCONN__": "REDACTED_NOT_CONFIGURED"
+      },
+      "filter": {
+        "name": "Airtable found a queued reply",
+        "conditions": [
+          [
+            {
+              "a": "{{1.id}}",
+              "o": "exist"
+            }
+          ]
+        ]
+      },
+      "mapper": {
+        "bodyType": "collection",
+        "contents": [
+          {
+            "text": "{{1.`Email reply draft`}}",
+            "image": {}
+          }
+        ],
+        "threadId": "{{1.`Gmail Thread ID`}}",
+        "replyMode": "sender"
+      }
+    },
+    {
+      "id": 3,
+      "module": "airtable:ActionUpdateRecords",
+      "version": 3,
+      "parameters": {
+        "__IMTCONN__": "REDACTED_NOT_CONFIGURED"
+      },
+      "mapper": {
+        "id": "{{1.id}}",
+        "base": "RESOURCE_ID_REDACTED",
+        "table": "RESOURCE_ID_REDACTED",
+        "record": {
+          "FIELD_11": "{{now}}",
+          "FIELD_02": {},
+          "FIELD_12": false
+        },
+        "typecast": false,
+        "useColumnId": false
+      }
+    }
+  ]
+}

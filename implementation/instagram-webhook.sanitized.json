@@ -1,0 +1,92 @@
+{
+  "title": "Instagram webhook integration",
+  "artifact_type": "sanitized documentation-only excerpt of existing Make scenario",
+  "importable": false,
+  "export_review_date": "2026-12-24",
+  "notes": [
+    "Module IDs are local step numbers, not live scenario or connection identifiers.",
+    "Account connections, hook IDs, full export metadata and resource IDs are removed or replaced. Field aliases are consistent across these copies but do not identify live fields.",
+    "Redactions are intentional; this document is not a deployable Make blueprint or a security certification.",
+    "The original verification-token comparison is shown with a placeholder. This excerpt preserves the observed filter conditions; it does not prove webhook authentication or signature verification."
+  ],
+  "flow": [
+    {
+      "id": 1,
+      "module": "gateway:CustomWebHook",
+      "version": 1,
+      "parameters": {
+        "hook": "REDACTED_NOT_CONFIGURED",
+        "maxResults": 1
+      },
+      "mapper": {}
+    },
+    {
+      "id": 2,
+      "module": "gateway:WebhookRespond",
+      "version": 1,
+      "parameters": {},
+      "filter": {
+        "name": "Accept Instagram message events",
+        "conditions": [
+          [
+            {
+              "a": "{{1.`hub.mode`}}",
+              "o": "notexist"
+            }
+          ],
+          [
+            {
+              "a": "{{1.`hub.verify_token`}}",
+              "b": "VERIFICATION_TOKEN_REDACTED",
+              "o": "text:equal"
+            }
+          ]
+        ]
+      },
+      "mapper": {
+        "body": "{{1.`hub.challenge`}}",
+        "status": "200",
+        "headers": []
+      }
+    },
+    {
+      "id": 3,
+      "module": "airtable:ActionCreateRecord",
+      "version": 3,
+      "parameters": {
+        "__IMTCONN__": "REDACTED_NOT_CONFIGURED"
+      },
+      "filter": {
+        "name": "Only Instagram messages",
+        "conditions": [
+          [
+            {
+              "a": "{{1.`hub.mode`}}",
+              "o": "notexist"
+            },
+            {
+              "a": "{{1.entry[].messaging[].recipient.id}}",
+              "b": "{{1.entry[].id}}",
+              "o": "text:equal"
+            }
+          ]
+        ]
+      },
+      "mapper": {
+        "base": "RESOURCE_ID_REDACTED",
+        "table": "RESOURCE_ID_REDACTED",
+        "record": {
+          "FIELD_01": "{{1.senderName}}",
+          "FIELD_02": {},
+          "FIELD_03": "{{1.entry[].messaging[].message.text}}",
+          "FIELD_06": "Instagram DM",
+          "FIELD_08": "Instagram DM",
+          "FIELD_09": "{{if(if(if(if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"reschedul\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"change our booking\")); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"change my booking\")); true; if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"change our confirmed booking\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"change our event\")); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"change my event\"))); true; if(if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"cancel our\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"cancel my\")); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"move our event\")); true; if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"update our booking\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"update the guest count\")))); \"Existing Event Change\"; if(if(if(if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"quote\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"pricing\")); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"price\")); true; if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"estimate\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"menu\"))); true; if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"how much\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"available\")); true; if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"availability\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"what would you charge\")))); \"Menu & Quote Request\"; if(if(if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"reserve\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"ready to book\")); true; if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"please book\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"like to book\"))); true; if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"want to book\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"confirm our booking\")); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"new event booking\"))); \"New Event Booking\"; if(if(if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"do you deliver\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"do you offer\")); true; if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"where are you located\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"service area\"))); true; if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"business hours\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"what services\")); true; if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"how does this work\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"dietary accommodations\")))); \"General Question\"; \"Needs Review\"))))}}",
+          "FIELD_10": "{{if(if(if(if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"reschedul\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"change our booking\")); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"change my booking\")); true; if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"change our confirmed booking\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"change our event\")); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"change my event\"))); true; if(if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"cancel our\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"cancel my\")); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"move our event\")); true; if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"update our booking\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"update the guest count\")))); \"Check the booking and confirm the requested change\"; if(if(if(if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"quote\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"pricing\")); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"price\")); true; if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"estimate\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"menu\"))); true; if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"how much\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"available\")); true; if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"availability\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"what would you charge\")))); \"Check availability and prepare a quote\"; if(if(if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"reserve\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"ready to book\")); true; if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"please book\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"like to book\"))); true; if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"want to book\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"confirm our booking\")); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"new event booking\"))); \"Confirm the date and send booking steps\"; if(if(if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"do you deliver\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"do you offer\")); true; if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"where are you located\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"service area\"))); true; if(if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"business hours\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"what services\")); true; if(contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"how does this work\"); true; contains(lower(ifempty(1.entry[].messaging[].message.text; emptystring)); \"dietary accommodations\")))); \"Reply with the requested information\"; \"Read the message and decide how to follow up\"))))}}"
+        },
+        "typecast": false,
+        "useColumnId": false
+      }
+    }
+  ]
+}

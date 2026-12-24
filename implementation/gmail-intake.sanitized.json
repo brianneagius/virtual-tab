@@ -1,0 +1,54 @@
+{
+  "title": "Gmail intake (test)",
+  "artifact_type": "sanitized documentation-only excerpt of existing Make scenario",
+  "importable": false,
+  "export_review_date": "2026-12-24",
+  "notes": [
+    "Module IDs are local step numbers, not live scenario or connection identifiers.",
+    "Account connections, hook IDs, full export metadata and resource IDs are removed or replaced. Field aliases are consistent across these copies but do not identify live fields.",
+    "Redactions are intentional; this document is not a deployable Make blueprint or a security certification.",
+    "The original Gmail search criteria are intentionally omitted. The classification and next-action expressions remain."
+  ],
+  "flow": [
+    {
+      "id": 1,
+      "module": "google-email:triggerWatchNewEmails",
+      "version": 4,
+      "parameters": {
+        "q": "REDACTED_GMAIL_SEARCH_CRITERIA",
+        "limit": 10,
+        "format": "full",
+        "markSeen": false,
+        "filterType": "gmailSearch",
+        "__IMTCONN__": "REDACTED_NOT_CONFIGURED"
+      },
+      "mapper": {}
+    },
+    {
+      "id": 2,
+      "module": "airtable:ActionCreateRecord",
+      "version": 3,
+      "parameters": {
+        "__IMTCONN__": "REDACTED_NOT_CONFIGURED"
+      },
+      "mapper": {
+        "base": "RESOURCE_ID_REDACTED",
+        "table": "RESOURCE_ID_REDACTED",
+        "record": {
+          "FIELD_01": "{{1.fromName}}",
+          "FIELD_02": {},
+          "FIELD_03": "{{1.fullTextBody}}",
+          "FIELD_04": "New",
+          "FIELD_05": "{{1.threadId}}",
+          "FIELD_06": "{{1.subject}}",
+          "FIELD_07": "{{1.fromEmail}}",
+          "FIELD_08": "Email",
+          "FIELD_09": "{{if(if(if(if(if(if(contains(lower(1.subject); \"reschedul\"); true; contains(lower(1.fullTextBody); \"reschedul\")); true; contains(lower(1.subject); \"change our booking\")); true; if(if(contains(lower(1.fullTextBody); \"change our booking\"); true; contains(lower(1.subject); \"change my booking\")); true; contains(lower(1.fullTextBody); \"change my booking\"))); true; if(if(if(contains(lower(1.subject); \"change our confirmed booking\"); true; contains(lower(1.fullTextBody); \"change our confirmed booking\")); true; contains(lower(1.subject); \"change our event\")); true; if(contains(lower(1.fullTextBody); \"change our event\"); true; contains(lower(1.subject); \"change my event\")))); true; if(if(if(if(contains(lower(1.fullTextBody); \"change my event\"); true; contains(lower(1.subject); \"cancel our\")); true; contains(lower(1.fullTextBody); \"cancel our\")); true; if(if(contains(lower(1.subject); \"cancel my\"); true; contains(lower(1.fullTextBody); \"cancel my\")); true; contains(lower(1.subject); \"move our event\"))); true; if(if(if(contains(lower(1.fullTextBody); \"move our event\"); true; contains(lower(1.subject); \"update our booking\")); true; contains(lower(1.fullTextBody); \"update our booking\")); true; if(contains(lower(1.subject); \"update the guest count\"); true; contains(lower(1.fullTextBody); \"update the guest count\"))))); \"Existing Event Change\"; if(if(if(if(if(if(contains(lower(1.subject); \"quote\"); true; contains(lower(1.fullTextBody); \"quote\")); true; contains(lower(1.subject); \"pricing\")); true; if(contains(lower(1.fullTextBody); \"pricing\"); true; contains(lower(1.subject); \"price\"))); true; if(if(contains(lower(1.fullTextBody); \"price\"); true; contains(lower(1.subject); \"estimate\")); true; if(contains(lower(1.fullTextBody); \"estimate\"); true; contains(lower(1.subject); \"menu\")))); true; if(if(if(if(contains(lower(1.fullTextBody); \"menu\"); true; contains(lower(1.subject); \"how much\")); true; contains(lower(1.fullTextBody); \"how much\")); true; if(contains(lower(1.subject); \"available\"); true; contains(lower(1.fullTextBody); \"available\"))); true; if(if(contains(lower(1.subject); \"availability\"); true; contains(lower(1.fullTextBody); \"availability\")); true; if(contains(lower(1.subject); \"what would you charge\"); true; contains(lower(1.fullTextBody); \"what would you charge\"))))); \"Menu & Quote Request\"; if(if(if(if(if(contains(lower(1.subject); \"reserve\"); true; contains(lower(1.fullTextBody); \"reserve\")); true; if(contains(lower(1.subject); \"ready to book\"); true; contains(lower(1.fullTextBody); \"ready to book\"))); true; if(if(contains(lower(1.subject); \"please book\"); true; contains(lower(1.fullTextBody); \"please book\")); true; contains(lower(1.subject); \"like to book\"))); true; if(if(if(contains(lower(1.fullTextBody); \"like to book\"); true; contains(lower(1.subject); \"want to book\")); true; if(contains(lower(1.fullTextBody); \"want to book\"); true; contains(lower(1.subject); \"confirm our booking\"))); true; if(if(contains(lower(1.fullTextBody); \"confirm our booking\"); true; contains(lower(1.subject); \"new event booking\")); true; contains(lower(1.fullTextBody); \"new event booking\")))); \"New Event Booking\"; if(if(if(if(if(contains(lower(1.subject); \"do you deliver\"); true; contains(lower(1.fullTextBody); \"do you deliver\")); true; if(contains(lower(1.subject); \"do you offer\"); true; contains(lower(1.fullTextBody); \"do you offer\"))); true; if(if(contains(lower(1.subject); \"where are you located\"); true; contains(lower(1.fullTextBody); \"where are you located\")); true; if(contains(lower(1.subject); \"service area\"); true; contains(lower(1.fullTextBody); \"service area\")))); true; if(if(if(contains(lower(1.subject); \"business hours\"); true; contains(lower(1.fullTextBody); \"business hours\")); true; if(contains(lower(1.subject); \"what services\"); true; contains(lower(1.fullTextBody); \"what services\"))); true; if(if(contains(lower(1.subject); \"how does this work\"); true; contains(lower(1.fullTextBody); \"how does this work\")); true; if(contains(lower(1.subject); \"dietary accommodations\"); true; contains(lower(1.fullTextBody); \"dietary accommodations\"))))); \"General Question\"; \"Needs Review\"))))}}",
+          "FIELD_10": "{{if(if(if(if(if(if(contains(lower(1.subject); \"reschedul\"); true; contains(lower(1.fullTextBody); \"reschedul\")); true; contains(lower(1.subject); \"change our booking\")); true; if(if(contains(lower(1.fullTextBody); \"change our booking\"); true; contains(lower(1.subject); \"change my booking\")); true; contains(lower(1.fullTextBody); \"change my booking\"))); true; if(if(if(contains(lower(1.subject); \"change our confirmed booking\"); true; contains(lower(1.fullTextBody); \"change our confirmed booking\")); true; contains(lower(1.subject); \"change our event\")); true; if(contains(lower(1.fullTextBody); \"change our event\"); true; contains(lower(1.subject); \"change my event\")))); true; if(if(if(if(contains(lower(1.fullTextBody); \"change my event\"); true; contains(lower(1.subject); \"cancel our\")); true; contains(lower(1.fullTextBody); \"cancel our\")); true; if(if(contains(lower(1.subject); \"cancel my\"); true; contains(lower(1.fullTextBody); \"cancel my\")); true; contains(lower(1.subject); \"move our event\"))); true; if(if(if(contains(lower(1.fullTextBody); \"move our event\"); true; contains(lower(1.subject); \"update our booking\")); true; contains(lower(1.fullTextBody); \"update our booking\")); true; if(contains(lower(1.subject); \"update the guest count\"); true; contains(lower(1.fullTextBody); \"update the guest count\"))))); \"Check the booking and confirm the requested change\"; if(if(if(if(if(if(contains(lower(1.subject); \"quote\"); true; contains(lower(1.fullTextBody); \"quote\")); true; contains(lower(1.subject); \"pricing\")); true; if(contains(lower(1.fullTextBody); \"pricing\"); true; contains(lower(1.subject); \"price\"))); true; if(if(contains(lower(1.fullTextBody); \"price\"); true; contains(lower(1.subject); \"estimate\")); true; if(contains(lower(1.fullTextBody); \"estimate\"); true; contains(lower(1.subject); \"menu\")))); true; if(if(if(if(contains(lower(1.fullTextBody); \"menu\"); true; contains(lower(1.subject); \"how much\")); true; contains(lower(1.fullTextBody); \"how much\")); true; if(contains(lower(1.subject); \"available\"); true; contains(lower(1.fullTextBody); \"available\"))); true; if(if(contains(lower(1.subject); \"availability\"); true; contains(lower(1.fullTextBody); \"availability\")); true; if(contains(lower(1.subject); \"what would you charge\"); true; contains(lower(1.fullTextBody); \"what would you charge\"))))); \"Check availability and prepare a quote\"; if(if(if(if(if(contains(lower(1.subject); \"reserve\"); true; contains(lower(1.fullTextBody); \"reserve\")); true; if(contains(lower(1.subject); \"ready to book\"); true; contains(lower(1.fullTextBody); \"ready to book\"))); true; if(if(contains(lower(1.subject); \"please book\"); true; contains(lower(1.fullTextBody); \"please book\")); true; contains(lower(1.subject); \"like to book\"))); true; if(if(if(contains(lower(1.fullTextBody); \"like to book\"); true; contains(lower(1.subject); \"want to book\")); true; if(contains(lower(1.fullTextBody); \"want to book\"); true; contains(lower(1.subject); \"confirm our booking\"))); true; if(if(contains(lower(1.fullTextBody); \"confirm our booking\"); true; contains(lower(1.subject); \"new event booking\")); true; contains(lower(1.fullTextBody); \"new event booking\")))); \"Confirm the date and send booking steps\"; if(if(if(if(if(contains(lower(1.subject); \"do you deliver\"); true; contains(lower(1.fullTextBody); \"do you deliver\")); true; if(contains(lower(1.subject); \"do you offer\"); true; contains(lower(1.fullTextBody); \"do you offer\"))); true; if(if(contains(lower(1.subject); \"where are you located\"); true; contains(lower(1.fullTextBody); \"where are you located\")); true; if(contains(lower(1.subject); \"service area\"); true; contains(lower(1.fullTextBody); \"service area\")))); true; if(if(if(contains(lower(1.subject); \"business hours\"); true; contains(lower(1.fullTextBody); \"business hours\")); true; if(contains(lower(1.subject); \"what services\"); true; contains(lower(1.fullTextBody); \"what services\"))); true; if(if(contains(lower(1.subject); \"how does this work\"); true; contains(lower(1.fullTextBody); \"how does this work\")); true; if(contains(lower(1.subject); \"dietary accommodations\"); true; contains(lower(1.fullTextBody); \"dietary accommodations\"))))); \"Reply with the requested information\"; \"Read the message and decide how to follow up\"))))}}"
+        },
+        "typecast": false,
+        "useColumnId": false
+      }
+    }
+  ]
+}
